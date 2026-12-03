@@ -1,11 +1,18 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-01T19:31:13Z",
+  "updatedAt": "2026-12-03T00:40:30Z",
   "flagship": "TAgent",
-  "flagshipStars": 205,
-  "mergedPullRequests": 13,
+  "flagshipStars": 204,
+  "mergedPullRequests": 14,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
+    {
+      "repo": "agentscope-ai/agentscope-java",
+      "number": 4508,
+      "title": "fix(durable): keep await deadlines independent of status polls",
+      "url": "https://github.com/agentscope-ai/agentscope-java/pull/4508",
+      "mergedAt": "2026-12-02T05:47:39Z"
+    },
     {
       "repo": "agentscope-ai/agentscope-java",
       "number": 4328,
@@ -99,7 +106,7 @@
     }
   ],
   "repoStars": {
-    "agentscope-ai/agentscope-java": 6542,
-    "spring-projects/spring-ai": 9709
+    "agentscope-ai/agentscope-java": 6554,
+    "spring-projects/spring-ai": 9713
   }
 }
