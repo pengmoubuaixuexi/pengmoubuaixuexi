@@ -1,8 +1,8 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-03T00:40:30Z",
+  "updatedAt": "2026-12-04T03:19:14Z",
   "flagship": "TAgent",
-  "flagshipStars": 204,
+  "flagshipStars": 203,
   "mergedPullRequests": 14,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
@@ -106,7 +106,7 @@
     }
   ],
   "repoStars": {
-    "agentscope-ai/agentscope-java": 6554,
-    "spring-projects/spring-ai": 9713
+    "spring-projects/spring-ai": 9723,
+    "agentscope-ai/agentscope-java": 6569
   }
 }
