@@ -1,6 +1,6 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-10T16:58:00Z",
+  "updatedAt": "2026-12-11T18:21:56Z",
   "flagship": "TAgent",
   "flagshipStars": 203,
   "mergedPullRequests": 14,
@@ -106,7 +106,7 @@
     }
   ],
   "repoStars": {
-    "agentscope-ai/agentscope-java": 6628,
-    "spring-projects/spring-ai": 9743
+    "spring-projects/spring-ai": 9746,
+    "agentscope-ai/agentscope-java": 6635
   }
 }
