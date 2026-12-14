@@ -1,11 +1,18 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-13T16:10:58Z",
+  "updatedAt": "2026-12-14T17:40:06Z",
   "flagship": "TAgent",
   "flagshipStars": 203,
-  "mergedPullRequests": 14,
+  "mergedPullRequests": 15,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
+    {
+      "repo": "huaweicloud/agentarts-sdk-js",
+      "number": 38,
+      "title": "fix(runtime): read FileProtocolStorage values at the JSON complexity limits",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-js/pull/38",
+      "mergedAt": "2026-12-14T01:45:55Z"
+    },
     {
       "repo": "agentscope-ai/agentscope-java",
       "number": 4508,
@@ -106,7 +113,8 @@
     }
   ],
   "repoStars": {
-    "agentscope-ai/agentscope-java": 6646,
-    "spring-projects/spring-ai": 9751
+    "agentscope-ai/agentscope-java": 6655,
+    "spring-projects/spring-ai": 9751,
+    "huaweicloud/agentarts-sdk-js": 0
   }
 }

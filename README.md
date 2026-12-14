@@ -54,6 +54,10 @@ Fixes sent back to the agent frameworks TAgent is built on — all merged.
 - [#3220](https://github.com/agentscope-ai/agentscope-java/pull/3220) fix(jdbc): return unconditional write versions atomically
 - [#3149](https://github.com/agentscope-ai/agentscope-java/pull/3149) fix(core): handle synchronous failures in model fallback
 - [#3128](https://github.com/agentscope-ai/agentscope-java/pull/3128) fix(core): retain reasoning details from all streaming chunks
+
+**[huaweicloud/agentarts-sdk-js](https://github.com/huaweicloud/agentarts-sdk-js)**
+
+- [#38](https://github.com/huaweicloud/agentarts-sdk-js/pull/38) fix(runtime): read FileProtocolStorage values at the JSON complexity limits
 <!-- merged-prs:end -->
 
 ## Research
