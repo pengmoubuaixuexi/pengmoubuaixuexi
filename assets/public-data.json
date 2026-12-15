@@ -1,8 +1,8 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-14T17:40:06Z",
+  "updatedAt": "2026-12-15T21:49:58Z",
   "flagship": "TAgent",
-  "flagshipStars": 203,
+  "flagshipStars": 199,
   "mergedPullRequests": 15,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
@@ -113,8 +113,8 @@
     }
   ],
   "repoStars": {
-    "agentscope-ai/agentscope-java": 6655,
-    "spring-projects/spring-ai": 9751,
+    "agentscope-ai/agentscope-java": 6664,
+    "spring-projects/spring-ai": 9753,
     "huaweicloud/agentarts-sdk-js": 0
   }
 }
