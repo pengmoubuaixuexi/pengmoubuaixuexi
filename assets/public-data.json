@@ -1,11 +1,18 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-16T13:33:56Z",
+  "updatedAt": "2026-12-17T08:35:14Z",
   "flagship": "TAgent",
   "flagshipStars": 199,
-  "mergedPullRequests": 15,
+  "mergedPullRequests": 16,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
+    {
+      "repo": "huaweicloud/agentarts-sdk-js",
+      "number": 43,
+      "title": "fix(a2a): release subscriptions when readers close after the task snapshot",
+      "url": "https://github.com/huaweicloud/agentarts-sdk-js/pull/43",
+      "mergedAt": "2026-12-17T03:11:06Z"
+    },
     {
       "repo": "huaweicloud/agentarts-sdk-js",
       "number": 38,
@@ -113,8 +120,8 @@
     }
   ],
   "repoStars": {
-    "spring-projects/spring-ai": 9755,
+    "spring-projects/spring-ai": 9756,
     "huaweicloud/agentarts-sdk-js": 0,
-    "agentscope-ai/agentscope-java": 6674
+    "agentscope-ai/agentscope-java": 6677
   }
 }

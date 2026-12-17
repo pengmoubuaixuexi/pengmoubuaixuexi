@@ -57,6 +57,7 @@ Fixes sent back to the agent frameworks TAgent is built on — all merged.
 
 **[huaweicloud/agentarts-sdk-js](https://github.com/huaweicloud/agentarts-sdk-js)**
 
+- [#43](https://github.com/huaweicloud/agentarts-sdk-js/pull/43) fix(a2a): release subscriptions when readers close after the task snapshot
 - [#38](https://github.com/huaweicloud/agentarts-sdk-js/pull/38) fix(runtime): read FileProtocolStorage values at the JSON complexity limits
 <!-- merged-prs:end -->
 
