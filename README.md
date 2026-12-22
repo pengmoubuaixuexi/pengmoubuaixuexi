@@ -55,6 +55,10 @@ Fixes sent back to the agent frameworks TAgent is built on — all merged.
 - [#3149](https://github.com/agentscope-ai/agentscope-java/pull/3149) fix(core): handle synchronous failures in model fallback
 - [#3128](https://github.com/agentscope-ai/agentscope-java/pull/3128) fix(core): retain reasoning details from all streaming chunks
 
+**[openJiuwen-ai/agent-core-java](https://github.com/openJiuwen-ai/agent-core-java)**
+
+- [#774](https://github.com/openJiuwen-ai/agent-core-java/pull/774) fix(multiagent): forward delegated messages as ReAct queries
+
 **[huaweicloud/agentarts-sdk-js](https://github.com/huaweicloud/agentarts-sdk-js)**
 
 - [#43](https://github.com/huaweicloud/agentarts-sdk-js/pull/43) fix(a2a): release subscriptions when readers close after the task snapshot
