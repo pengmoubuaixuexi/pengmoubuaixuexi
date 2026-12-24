@@ -1,11 +1,18 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-23T08:53:21Z",
+  "updatedAt": "2026-12-24T08:58:49Z",
   "flagship": "TAgent",
-  "flagshipStars": 199,
-  "mergedPullRequests": 17,
+  "flagshipStars": 200,
+  "mergedPullRequests": 18,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
+    {
+      "repo": "huaweicloud/agentarts-adapter-js",
+      "number": 57,
+      "title": "fix(dsh): preserve memory request cancellation during body reads",
+      "url": "https://github.com/huaweicloud/agentarts-adapter-js/pull/57",
+      "mergedAt": "2026-12-24T03:25:02Z"
+    },
     {
       "repo": "huaweicloud/agentarts-sdk-js",
       "number": 43,
@@ -127,9 +134,10 @@
     }
   ],
   "repoStars": {
-    "agentscope-ai/agentscope-java": 6718,
-    "openJiuwen-ai/agent-core-java": 165,
     "huaweicloud/agentarts-sdk-js": 1,
-    "spring-projects/spring-ai": 9783
+    "agentscope-ai/agentscope-java": 6721,
+    "openJiuwen-ai/agent-core-java": 197,
+    "huaweicloud/agentarts-adapter-js": 0,
+    "spring-projects/spring-ai": 9781
   }
 }
