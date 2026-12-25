@@ -1,6 +1,6 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-24T08:58:49Z",
+  "updatedAt": "2026-12-25T09:10:38Z",
   "flagship": "TAgent",
   "flagshipStars": 200,
   "mergedPullRequests": 18,
@@ -134,10 +134,10 @@
     }
   ],
   "repoStars": {
-    "huaweicloud/agentarts-sdk-js": 1,
-    "agentscope-ai/agentscope-java": 6721,
-    "openJiuwen-ai/agent-core-java": 197,
     "huaweicloud/agentarts-adapter-js": 0,
-    "spring-projects/spring-ai": 9781
+    "agentscope-ai/agentscope-java": 6737,
+    "spring-projects/spring-ai": 9788,
+    "openJiuwen-ai/agent-core-java": 201,
+    "huaweicloud/agentarts-sdk-js": 1
   }
 }
