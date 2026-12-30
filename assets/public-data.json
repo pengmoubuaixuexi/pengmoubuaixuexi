@@ -1,11 +1,18 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-29T09:43:44Z",
+  "updatedAt": "2026-12-30T09:30:58Z",
   "flagship": "TAgent",
-  "flagshipStars": 200,
-  "mergedPullRequests": 18,
+  "flagshipStars": 199,
+  "mergedPullRequests": 19,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
+    {
+      "repo": "openJiuwen-ai/agent-infer",
+      "number": 165,
+      "title": "fix(agentbench): do not treat Claude API errors as completed turns",
+      "url": "https://github.com/openJiuwen-ai/agent-infer/pull/165",
+      "mergedAt": "2026-12-30T09:13:34Z"
+    },
     {
       "repo": "huaweicloud/agentarts-adapter-js",
       "number": 57,
@@ -134,10 +141,11 @@
     }
   ],
   "repoStars": {
-    "openJiuwen-ai/agent-core-java": 209,
-    "huaweicloud/agentarts-adapter-js": 0,
+    "agentscope-ai/agentscope-java": 6766,
     "huaweicloud/agentarts-sdk-js": 1,
-    "agentscope-ai/agentscope-java": 6760,
-    "spring-projects/spring-ai": 9803
+    "spring-projects/spring-ai": 9811,
+    "openJiuwen-ai/agent-infer": 251,
+    "huaweicloud/agentarts-adapter-js": 0,
+    "openJiuwen-ai/agent-core-java": 210
   }
 }

@@ -55,6 +55,10 @@ Fixes sent back to the agent frameworks TAgent is built on — all merged.
 - [#3149](https://github.com/agentscope-ai/agentscope-java/pull/3149) fix(core): handle synchronous failures in model fallback
 - [#3128](https://github.com/agentscope-ai/agentscope-java/pull/3128) fix(core): retain reasoning details from all streaming chunks
 
+**[openJiuwen-ai/agent-infer](https://github.com/openJiuwen-ai/agent-infer)**
+
+- [#165](https://github.com/openJiuwen-ai/agent-infer/pull/165) fix(agentbench): do not treat Claude API errors as completed turns
+
 **[openJiuwen-ai/agent-core-java](https://github.com/openJiuwen-ai/agent-core-java)**
 
 - [#774](https://github.com/openJiuwen-ai/agent-core-java/pull/774) fix(multiagent): forward delegated messages as ReAct queries
