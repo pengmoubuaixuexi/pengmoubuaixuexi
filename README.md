@@ -55,6 +55,10 @@ Fixes sent back to the agent frameworks TAgent is built on — all merged.
 - [#3149](https://github.com/agentscope-ai/agentscope-java/pull/3149) fix(core): handle synchronous failures in model fallback
 - [#3128](https://github.com/agentscope-ai/agentscope-java/pull/3128) fix(core): retain reasoning details from all streaming chunks
 
+**[pierridotite/mobile-agent-testers](https://github.com/pierridotite/mobile-agent-testers)**
+
+- [#172](https://github.com/pierridotite/mobile-agent-testers/pull/172) test(compare): decode CLI output as UTF-8 on non-UTF-8 systems
+
 **[openJiuwen-ai/agent-infer](https://github.com/openJiuwen-ai/agent-infer)**
 
 - [#165](https://github.com/openJiuwen-ai/agent-infer/pull/165) fix(agentbench): do not treat Claude API errors as completed turns

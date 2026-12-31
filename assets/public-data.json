@@ -1,11 +1,18 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-30T09:30:58Z",
+  "updatedAt": "2026-12-31T12:16:02Z",
   "flagship": "TAgent",
   "flagshipStars": 199,
-  "mergedPullRequests": 19,
+  "mergedPullRequests": 20,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
+    {
+      "repo": "pierridotite/mobile-agent-testers",
+      "number": 172,
+      "title": "test(compare): decode CLI output as UTF-8 on non-UTF-8 systems",
+      "url": "https://github.com/pierridotite/mobile-agent-testers/pull/172",
+      "mergedAt": "2026-12-30T12:04:36Z"
+    },
     {
       "repo": "openJiuwen-ai/agent-infer",
       "number": 165,
@@ -141,11 +148,12 @@
     }
   ],
   "repoStars": {
-    "agentscope-ai/agentscope-java": 6766,
-    "huaweicloud/agentarts-sdk-js": 1,
-    "spring-projects/spring-ai": 9811,
-    "openJiuwen-ai/agent-infer": 251,
+    "openJiuwen-ai/agent-core-java": 211,
+    "openJiuwen-ai/agent-infer": 252,
+    "agentscope-ai/agentscope-java": 6779,
     "huaweicloud/agentarts-adapter-js": 0,
-    "openJiuwen-ai/agent-core-java": 210
+    "pierridotite/mobile-agent-testers": 5957,
+    "spring-projects/spring-ai": 9814,
+    "huaweicloud/agentarts-sdk-js": 1
   }
 }
