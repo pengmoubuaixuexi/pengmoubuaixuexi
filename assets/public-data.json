@@ -1,8 +1,8 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2026-12-31T12:16:02Z",
+  "updatedAt": "2027-01-01T09:54:38Z",
   "flagship": "TAgent",
-  "flagshipStars": 199,
+  "flagshipStars": 181,
   "mergedPullRequests": 20,
   "scope": "Merged pull requests authored by the owner in repositories the owner does not own",
   "pullRequests": [
@@ -148,12 +148,12 @@
     }
   ],
   "repoStars": {
-    "openJiuwen-ai/agent-core-java": 211,
-    "openJiuwen-ai/agent-infer": 252,
-    "agentscope-ai/agentscope-java": 6779,
-    "huaweicloud/agentarts-adapter-js": 0,
-    "pierridotite/mobile-agent-testers": 5957,
+    "pierridotite/mobile-agent-testers": 5992,
     "spring-projects/spring-ai": 9814,
+    "huaweicloud/agentarts-adapter-js": 0,
+    "openJiuwen-ai/agent-infer": 252,
+    "agentscope-ai/agentscope-java": 6782,
+    "openJiuwen-ai/agent-core-java": 211,
     "huaweicloud/agentarts-sdk-js": 1
   }
 }
