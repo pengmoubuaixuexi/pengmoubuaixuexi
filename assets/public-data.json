@@ -1,6 +1,6 @@
 {
   "owner": "pengmoubuaixuexi",
-  "updatedAt": "2027-01-01T09:54:38Z",
+  "updatedAt": "2027-01-02T09:19:07Z",
   "flagship": "TAgent",
   "flagshipStars": 181,
   "mergedPullRequests": 20,
@@ -148,12 +148,12 @@
     }
   ],
   "repoStars": {
-    "pierridotite/mobile-agent-testers": 5992,
-    "spring-projects/spring-ai": 9814,
     "huaweicloud/agentarts-adapter-js": 0,
-    "openJiuwen-ai/agent-infer": 252,
-    "agentscope-ai/agentscope-java": 6782,
+    "spring-projects/spring-ai": 9814,
+    "huaweicloud/agentarts-sdk-js": 1,
+    "agentscope-ai/agentscope-java": 6783,
     "openJiuwen-ai/agent-core-java": 211,
-    "huaweicloud/agentarts-sdk-js": 1
+    "pierridotite/mobile-agent-testers": 6012,
+    "openJiuwen-ai/agent-infer": 252
   }
 }
